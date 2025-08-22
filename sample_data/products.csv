@@ -1,0 +1,16 @@
+product_id,product_name,category,brand,price,cost,rating,review_count,launch_date
+P001,Wireless Headphones,Electronics,TechBrand,299.99,120.00,4.5,1250,2023-01-15
+P002,Running Shoes,Sports,SportFit,129.99,45.00,4.2,890,2023-02-10
+P003,Coffee Maker,Appliances,BrewMaster,199.99,85.00,4.7,2340,2022-11-20
+P004,Smartphone,Electronics,TechBrand,799.99,350.00,4.3,5670,2023-03-05
+P005,Yoga Mat,Sports,FitLife,49.99,15.00,4.1,456,2023-01-28
+P006,Laptop,Electronics,CompuTech,1299.99,650.00,4.6,3420,2023-04-12
+P007,Protein Powder,Health,NutriMax,79.99,25.00,4.4,1890,2023-02-22
+P008,Gaming Chair,Furniture,ComfortZone,349.99,140.00,4.3,678,2023-03-18
+P009,Smartwatch,Electronics,TechBrand,399.99,180.00,4.5,2100,2023-05-01
+P010,Blender,Appliances,KitchenPro,149.99,60.00,4.2,1120,2023-01-10
+P011,Basketball,Sports,SportFit,29.99,8.00,4.0,234,2023-02-15
+P012,Tablet,Electronics,CompuTech,499.99,220.00,4.4,1560,2023-06-08
+P013,Desk Lamp,Furniture,LightUp,89.99,30.00,4.1,345,2023-03-25
+P014,Protein Bar Box,Health,NutriMax,39.99,12.00,4.3,789,2023-04-05
+P015,Monitor,Electronics,TechBrand,549.99,250.00,4.7,2890,2023-07-15
